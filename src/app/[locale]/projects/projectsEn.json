@@ -12,18 +12,18 @@
         ]
       },
       "technologies": [
-          {
-            "img": "https://img.icons8.com/color/48/html-5--v1.png",
-            "label": "HTML"
-          },
-          {
-            "img": "https://img.icons8.com/color/48/css3.png",
-            "label": "CSS"
-          },
-          {
-            "img": "https://img.icons8.com/color/48/javascript--v1.png",
-            "label": "JavaScript"
-          }
+        {
+          "img": "https://img.icons8.com/color/48/html-5--v1.png",
+          "label": "HTML"
+        },
+        {
+          "img": "https://img.icons8.com/color/48/css3.png",
+          "label": "CSS"
+        },
+        {
+          "img": "https://img.icons8.com/color/48/javascript--v1.png",
+          "label": "JavaScript"
+        }
       ]
     },
     {
@@ -42,7 +42,7 @@
       "technologies": [
         {
           "label": "WordPress",
-          "img":"/wordpress.svg"
+          "img": "/wordpress.svg"
         },
         {
           "img": "https://img.icons8.com/color/48/css3.png",
@@ -70,7 +70,7 @@
       "technologies": [
         {
           "label": "WordPress",
-          "img":"/wordpress.svg"
+          "img": "/wordpress.svg"
         },
         {
           "img": "https://img.icons8.com/color/48/css3.png",
@@ -95,23 +95,23 @@
       "technologies": [
         {
           "label": "React Native",
-          "img":"/reactNative.svg"
+          "img": "/reactNative.svg"
         },
         {
           "label": "Tailwind",
-          "img":"/tailwind.svg"
+          "img": "/tailwind.svg"
         },
         {
           "label": "NodeJs",
-          "img":"/nodejs.svg"
+          "img": "/nodejs.svg"
         },
         {
           "label": "Express",
-          "img":"/express.svg"
+          "img": "/express.svg"
         },
         {
           "label": "MongoDb",
-          "img":"/mongodb.svg"
+          "img": "/mongodb.svg"
         }
       ]
     },
@@ -128,19 +128,19 @@
       "technologies": [
         {
           "label": "NextJs",
-          "img":"/nextjs.svg"
+          "img": "/nextjs.svg"
         },
         {
           "label": "Tailwind",
-          "img":"/tailwind.svg"
+          "img": "/tailwind.svg"
         },
         {
           "label": "NodeJs",
-          "img":"/nodejs.svg"
+          "img": "/nodejs.svg"
         },
         {
           "label": "Socket.io",
-          "img":"/socketio.svg"
+          "img": "/socketio.svg"
         }
       ]
     },
@@ -156,12 +156,11 @@
           "/closMobile.webm"
         ]
       },
-      "website_link": "https://leclosmontagny.fr/",
       "github_link": "https://github.com/Evanchauffour/leclosmontagny",
       "technologies": [
         {
           "label": "WordPress",
-          "img":"/wordpress.svg"
+          "img": "/wordpress.svg"
         },
         {
           "img": "https://img.icons8.com/color/48/css3.png",
@@ -185,7 +184,7 @@
       "technologies": [
         {
           "label": "VueJs",
-          "img":"/vuejs.svg"
+          "img": "/vuejs.svg"
         },
         {
           "img": "/cypress.svg",
@@ -205,7 +204,7 @@
       "technologies": [
         {
           "label": "VueJs",
-          "img":"/vuejs.svg"
+          "img": "/vuejs.svg"
         },
         {
           "img": "/cypress.svg",
@@ -213,7 +212,7 @@
         },
         {
           "label": "Java",
-          "img":"https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png"
+          "img": "https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png"
         }
       ]
     },
@@ -229,7 +228,7 @@
       "technologies": [
         {
           "label": "VueJs",
-          "img":"/vuejs.svg"
+          "img": "/vuejs.svg"
         },
         {
           "img": "/cypress.svg",
@@ -237,7 +236,7 @@
         },
         {
           "label": "Java",
-          "img":"https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png"
+          "img": "https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png"
         }
       ]
     }
