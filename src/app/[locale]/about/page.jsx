@@ -69,7 +69,7 @@ export default function About() {
             >
               <div className="p-7 light:bg-lightBackground darkTheme:bg-darkBackground">
                 <h2 className='mb-5 text-2xl light:text-lightText darkTheme:text-lightBackground'>Hey ! <br/>{t('me')}<br/>{t('jobAndAge')}</h2>
-                <p className='font-sora font-thin leading-5 light:text-lightText darkTheme:text-lightBackground'>{t('content')} <a href='https://www.weprode.com/' rel='noopener noreferrer' target='_blank' className='underline'>WeProde</a></p>
+                <p className='font-sora font-thin leading-5 light:text-lightText darkTheme:text-lightBackground'>{t('content')} <a href='https://opstaffai.com/en' rel='noopener noreferrer' target='_blank' className='underline'>OpStaff AI</a></p>
               </div>
             </motion.div>
           </div>
