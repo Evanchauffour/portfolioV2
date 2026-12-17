@@ -4,7 +4,7 @@ import { useEffect, useMemo } from "react";
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
-import pp from '../../../../public/pp.JPG';
+import pp from '../../../../public/pp.jpg';
 import Header from "../../../components/header/Header";
 import Footer from "../../../components/footer/Footer";
 import Title from '../../../components/title/Title';
