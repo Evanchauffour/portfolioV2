@@ -10,7 +10,8 @@
         height: 2px;
         transition: all 0.5s ease;
     }
-    &:hover::before{
+    &:hover::before,
+    &.active::before{
         left: 0;
         width: 100%;
     }

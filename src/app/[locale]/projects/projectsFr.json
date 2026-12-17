@@ -2,174 +2,106 @@
   "portfolio": [
     {
       "id": "1",
-      "name": "Page produit",
-      "description": "Ce site web est un concept de page produit que j'ai réalisé dans le cadre d'un concours organisé par un youtuber. J'ai donc créé cette page en m'inspirant d'un design déjà existant auquel j'ai ajouté un menu burger ainsi qu'un mode sombre. Cette page est réalisée en HTML, Css et Vanilla js.",
-      "website_link": "https://evanchauffour.github.io/Concours-Product-page/",
-      "github_link": "https://github.com/Evanchauffour/Concours-Product-page",
-      "images": {
-        "desktop": [
-          "/pageProduct.webm"
-        ]
-      },
+      "name": "Plateforme de formation interne",
+      "year": "2025",
+      "kind": "Freelance",
+      "summary": "Application métier qui permet à une entreprise de déposer des contenus, dont des vidéos, pour que ses collaborateurs se forment et répondent à des quiz.",
+      "detail": "Mission freelance menée seul, de novembre 2024 à mars 2025. L'entreprise avait besoin d'un endroit où déposer ses formations, et d'un moyen de vérifier que les collaborateurs les avaient suivies. J'ai pris le projet des maquettes jusqu'à la mise en production.",
+      "work": [
+        "Cadrage du besoin et maquettes de l'application",
+        "Développement de la plateforme de A à Z",
+        "Upload et gestion des vidéos de formation",
+        "Parcours de consultation des contenus, puis quiz pour valider les acquis",
+        "Mise en production et gestion de l'infrastructure avec Coolify"
+      ],
       "technologies": [
-        {
-          "img": "https://img.icons8.com/color/48/html-5--v1.png",
-          "label": "HTML"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
+        "Next.js",
+        "Prisma",
+        "PostgreSQL",
+        "Supabase",
+        "Coolify"
       ]
     },
     {
       "id": "2",
-      "name": "Patricia Revollat",
-      "description": "J'ai eu l'opportunité de concevoir un site web personnel pour une kinésiologue magnétiseur. Ce projet a été réalisé en utilisant WordPress pour créer une vitrine en ligne attrayante et informative. Le site comprend des sections informatives essentielles, notamment une présentation détaillée de la kinésiologue magnétiseur, son approche, ses méthodes, les services proposés... Pour dynamiser l'expérience utilisateur, j'ai intégré des animations subtiles à l'aide de JavaScript. Ces animations ajoutent une touche d'interactivité au site tout en maintenant une ambiance professionnelle. Enfin, un formulaire de contact personnalisé a été inclus pour faciliter la communication entre la kinésiologue magnétiseur et les visiteurs du site. Cela permet aux clients potentiels de poser des questions, de demander des informations complémentaires ou de prendre rendez-vous directement.",
-      "website_link": "https://patriciarevollat.fr/",
-      "images": {
-        "desktop": [
-          "/patricia.webm"
-        ],
-        "mobile": [
-          "/patriciaMobile.webm"
-        ]
-      },
+      "name": "Vivre & Vaincre Charcot",
+      "year": "2026",
+      "kind": "Freelance",
+      "summary": "Site vitrine de l'association, pour soutenir les malades de Charcot et présenter ses actions.",
+      "detail": "Le site présente l'association, explique la maladie, publie des témoignages, relaie des avancées de la recherche et annonce les événements. Les contenus sont administrables dans Sanity.",
+      "work": [
+        "Conception et développement du site avec Next.js",
+        "Pages de présentation, témoignages, articles et événements",
+        "Intégration du contenu dans Sanity, pour que l'association puisse le mettre à jour",
+        "Mise en ligne du site"
+      ],
+      "images": [
+        "/projectsImg/vivre-charcot.jpg"
+      ],
       "technologies": [
-        {
-          "label": "WordPress",
-          "img": "/wordpress.svg"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
-      ]
+        "Next.js",
+        "Sanity"
+      ],
+      "website_link": "https://www.vivre-et-vaincre-charcot.fr/"
     },
     {
       "id": "3",
-      "name": "Lucile Marjollet",
-      "description": "J'ai réalisé un site vitrine sous WordPress pour une psychopraticienne relationnelle, un projet personnel visant à présenter son activité de manière professionnelle et attrayante. Le site est basé sur WordPress pour sa facilité d'utilisation et sa gestion de contenu, permettant ainsi à la psychopraticienne de mettre à jour le contenu elle-même. J'ai intégré des animations JavaScript pour donner vie au site, renforçant ainsi son attrait visuel tout en maintenant un environnement calme et professionnel. Ce projet a permis de créer une présence en ligne engageante et professionnelle pour la psychopraticienne, en mettant en valeur son expertise tout en captivant l'attention des visiteurs grâce aux animations subtiles.",
-      "website_link": "https://lucilemarjollet.com/",
-      "images": {
-        "desktop": [
-          "/lucile.webm"
-        ],
-        "mobile": [
-          "/lucileMobile.webm"
-        ]
-      },
+      "name": "Connecteur documentaire",
+      "year": "2026",
+      "kind": "Freelance",
+      "summary": "Connecteur en Python entre une plateforme de gestion documentaire et un système tiers.",
+      "detail": "Mission de novembre à décembre 2026. Les deux systèmes ne partageaient pas leurs informations : le connecteur fait le lien. Je l'ai développé en Python, de A à Z, à partir de bases en Python, de mon expérience full stack et d'outils d'IA.",
+      "work": [
+        "Analyse du besoin entre la plateforme documentaire et le système tiers",
+        "Conception de l'intégration",
+        "Développement d'une solution fonctionnelle en Python",
+        "Livraison d'une version utilisable"
+      ],
       "technologies": [
-        {
-          "label": "WordPress",
-          "img": "/wordpress.svg"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
+        "Python"
       ]
     },
     {
       "id": "4",
-      "name": "ShareSpend",
-      "description": "ShareSpend est une application mobile que je développe actuellement en utilisant React Native pendant mon temps libre. Elle simplifie le suivi et la gestion des dépenses partagées entre amis, familles ou collègues. Avec une interface conviviale, ShareSpend rend la gestion financière facile et efficace. Une fois terminée, elle sera peut-être disponible sur les plateformes de téléchargement, concrétisant ainsi mon projet de A à Z.",
-      "images": {
-        "mobile": [
-          "/sharespendCompressed.webm"
-        ]
-      },
-      "github_link": "https://github.com/Evanchauffour/ShareSpend-Backend",
+      "name": "BeBudg",
+      "year": "2026",
+      "kind": "Projet personnel",
+      "summary": "Application de gestion de budget, avec de l'intelligence artificielle et l'open banking.",
+      "detail": "Je l'ai construite pour moi, comme un produit à part entière, pas comme une commande. L'application relie les comptes grâce à l'open banking, et intègre de l'intelligence artificielle dans la gestion du budget.",
+      "work": [
+        "Conception du produit et de son usage",
+        "Application mobile en React Native",
+        "API en NestJS",
+        "Intégration de l'open banking et de l'IA"
+      ],
+      "images": [
+        "/projectsImg/bebudg.jpg"
+      ],
       "technologies": [
-        {
-          "label": "React Native",
-          "img": "/reactNative.svg"
-        },
-        {
-          "label": "Tailwind",
-          "img": "/tailwind.svg"
-        },
-        {
-          "label": "NodeJs",
-          "img": "/nodejs.svg"
-        },
-        {
-          "label": "Express",
-          "img": "/express.svg"
-        },
-        {
-          "label": "MongoDb",
-          "img": "/mongodb.svg"
-        }
+        "React Native",
+        "NestJS"
       ]
     },
     {
       "id": "5",
-      "name": "Serre connectée",
-      "description": "La serre connectée est un projet réalisé dans le cadre de mes études. Le but était de concevoir une serre connectée via Arduino, pouvant être pilotée à distance. Dans ce projet, j'ai développé l'application de contrôle de la serre. Pour récupérer les données de la serre, j'ai utilisé un serveur Node.js dans lequel j'ai intégré la bibliothèque Socket.io afin d'envoyer les données en temps réel au frontend de l'application grâce aux WebSockets. Pour l'interface, j'ai utilisé Next.js ainsi que la bibliothèque Socket.io pour récupérer les données de la serre.",
-      "images": {
-        "desktop": [
-          "/serre.webm"
-        ]
-      },
-      "github_link": "https://github.com/Evanchauffour/Serre",
+      "name": "LifeCanvas",
+      "year": "2026",
+      "kind": "Projet personnel",
+      "summary": "SaaS qui génère des dessins infinis à partir des photos des utilisateurs.",
+      "detail": "Le principe est de partir d'une photo réelle et d'en tirer une série de dessins, plutôt qu'une seule image. C'est un produit que j'ai construit pour moi.",
+      "work": [
+        "Conception du produit et du parcours : une photo en entrée, des dessins en sortie",
+        "Interface en Next.js",
+        "API en NestJS",
+        "Génération des dessins via des API d'IA, dont OpenAI"
+      ],
+      "images": [
+        "/projectsImg/life-canvas.jpg"
+      ],
       "technologies": [
-        {
-          "label": "NextJs",
-          "img": "/nextjs.svg"
-        },
-        {
-          "label": "Tailwind",
-          "img": "/tailwind.svg"
-        },
-        {
-          "label": "NodeJs",
-          "img": "/nodejs.svg"
-        },
-        {
-          "label": "Socket.io",
-          "img": "/socketio.svg"
-        }
-      ]
-    },
-    {
-      "id": "6",
-      "name": "le clos montagny",
-      "description": "J'ai eu l'opportunité de travailler sur un projet scolaire intitulé 'Le Clos Montagny', réalisé sur deux semaines : une semaine de design et une semaine de développement, dont je me suis chargé. Notre cliente souhaitait un site web qui lui ressemble pour présenter ses trois gîtes. Nous avons utilisé WordPress pour ce projet afin de permettre à notre cliente de modifier son contenu comme elle le souhaite et de faire évoluer le site. Le site comprend une présentation détaillée des trois gîtes, mettant en avant leurs caractéristiques uniques et les services offerts. Nous avons également intégré des images attrayantes et des descriptions détaillées pour chaque gîte, afin de fournir aux visiteurs toutes les informations nécessaires pour faire un choix éclairé. Pour améliorer l'expérience utilisateur, nous avons inclus des animations subtiles à l'aide de JavaScript, ajoutant une touche d'interactivité tout en maintenant une ambiance conviviale et professionnelle. Enfin, un formulaire de contact personnalisé a été ajouté pour faciliter la communication entre notre cliente et les visiteurs du site, permettant aux clients potentiels de poser des questions, de demander des informations complémentaires ou de réserver un séjour directement.",
-      "images": {
-        "desktop": [
-          "/clos.webm"
-        ],
-        "mobile": [
-          "/closMobile.webm"
-        ]
-      },
-      "github_link": "https://github.com/Evanchauffour/leclosmontagny",
-      "technologies": [
-        {
-          "label": "WordPress",
-          "img": "/wordpress.svg"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
+        "Next.js",
+        "NestJS",
+        "OpenAI"
       ]
     }
   ]

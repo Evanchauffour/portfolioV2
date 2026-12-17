@@ -1,68 +1,61 @@
 'use client'
 
-import React, { useEffect, useState } from 'react'
-import styles from '../app/[locale]/projects/projects.module.scss'
+import Image from 'next/image'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
-import Tags from './tags/tags'
 
-export default function ProjectsListItems({project, index}) {
+const ink = 'light:text-lightText darkTheme:text-darkText'
 
-  const [isHovering, setIshovering] = useState(false)
-
-  const themeColor = [
-    {
-      color: 'from-darkPrimary to-lightAccent',
-      theme: 'theme1'
-    },
-    {
-      color: 'from-red-500 to-lightAccent',
-      theme: 'theme2'
-    },
-    {
-      color: 'from-theme3-primary to-theme3-accent',
-      theme: 'theme3'
-    }
-  ];
-
-  useEffect(() => {
-    if (typeof localStorage !== 'undefined') {
-      localStorage.getItem('themeColor')
-      document.documentElement.classList.remove('theme1', 'theme2', 'theme3');
-      document.documentElement.classList.add(themeColor[localStorage.getItem('themeColor') ? localStorage.getItem('themeColor') : 0].theme); 
-    }
-  }, []);
+export default function ProjectsListItems({ project, index }) {
+  const number = String(index + 1).padStart(2, '0')
+  const image = project.images?.[0]
 
   return (
-    <div onMouseEnter={() => setIshovering(true)} onMouseLeave={() => setIshovering(false)}>
-    <Link 
-      href={`/projects/${project.id}`} key={index}         
+    <motion.li
+      initial={{ opacity: 0, y: 12 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.5 }}
+      transition={{ duration: 0.45, delay: index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+      className="border-b light:border-lightText/15 darkTheme:border-darkText/20"
     >
-      <motion.div 
-        className={`${styles.linkItem} mb-5 rounded-lg flex lg:flex-row flex-col justify-between p-4 md:p-5 light:text-lightText light:hover:text-lightText darkTheme:text-darkText darkTheme:hover:text-darkText light:bg-lightBackground transition-shadow duration-500 ease-in-out darkTheme:bg-darkBackground shadow-md md:shadow-none md:hover:shadow-lg darkTheme:shadow-black light:shadow-text-neutral-700`}
-        whileHover="visible"
+      <Link
+        href={`/projects/${project.id}`}
+        className={`group relative -mx-3 my-2 flex flex-col gap-5 rounded-2xl px-3 py-6 transition-colors duration-300 md:flex-row md:items-center md:gap-10 md:py-8 ${ink}`}
       >
-        <h2 
-            className={`font-normal transition-all duration-300`}
-          >
-          <span style={{fontSize: '4vw'}}>{index + 1} -
-          </span>{project.name}
-        </h2>
-        {isHovering && (
-        <ul className="md:flex flex-row gap-2 self-start lg:self-end hidden">
-          {project.technologies.map((techno, index) => (
-            <Tags technoImg={techno.img} index={index} label={techno.label} key={index} animationDelay={0.2}/>
-          ))}
-        </ul>
+        <span
+          aria-hidden
+          className="pointer-events-none absolute inset-0 rounded-2xl bg-gradient-to-r from-darkPrimary/15 to-darkAccent/10 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 theme2:from-theme2-primary/15 theme2:to-theme2-accent/10 theme3:from-theme3-primary/18 theme3:to-theme3-accent/12"
+        />
+        {image && (
+          <div className="relative z-10 aspect-[16/10] w-full overflow-hidden rounded-xl md:order-last md:aspect-auto md:h-28 md:w-44 md:shrink-0">
+            <Image
+              src={image}
+              alt=""
+              fill
+              sizes="(min-width: 768px) 176px, 100vw"
+              className="object-cover"
+            />
+          </div>
         )}
-        <ul className="md:hidden flex-row flex-wrap gap-2 self-start lg:self-end flex">
-          {project.technologies.map((techno, index) => (
-            <Tags technoImg={techno.img} index={index} label={techno.label} key={index} animationDelay={0.2}/>
-          ))}
-        </ul>
-        </motion.div>
+        <div className="relative z-10 flex min-w-0 flex-1 gap-4 md:gap-8">
+          <span className="pt-2 text-xs font-medium tabular-nums opacity-45">{number}</span>
+          <div className="min-w-0">
+            <h2 className="relative w-fit max-w-full text-3xl font-medium tracking-tight md:text-5xl">
+              {project.name}
+              <span aria-hidden className="absolute left-full top-1/2 ml-3 hidden -translate-y-1/2 text-3xl opacity-0 transition-all duration-300 group-hover:translate-x-1 group-hover:opacity-70 md:block">→</span>
+            </h2>
+            <p className="mt-3 text-sm font-medium">
+              {project.year} — {project.kind}
+            </p>
+            <p className="mt-3 max-w-xl text-sm leading-6 opacity-75 md:text-base md:leading-7">
+              {project.summary}
+            </p>
+            <p className="mt-4 text-xs font-medium opacity-50">
+              {project.technologies.join(' · ')}
+            </p>
+          </div>
+        </div>
       </Link>
-      </div>
+    </motion.li>
   )
 }
-

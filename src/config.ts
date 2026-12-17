@@ -1,16 +1,14 @@
-import {Pathnames} from 'next-intl/navigation';
+import {defineRouting} from 'next-intl/routing';
 
-export const defaultLocale = 'fr' as const;
-export const locales = ['en', 'fr'] as const;
+export const routing = defineRouting({
+  locales: ['en', 'fr'],
+  defaultLocale: 'fr',
+  pathnames: {
+    '/': '/',
+    '/about': '/about',
+    '/projects': '/projects',
+    '/projects/[slug]': '/projects/[slug]',
+  }
+});
 
-export const pathnames = {
-  '/': '/',
-  '/about': '/about',
-  '/projects': '/projects',
-  '/projects[id]': '/projects[id]',
-} satisfies Pathnames<typeof locales>;
-
-// Use the default: `always`
-export const localePrefix = undefined;
-
-export type AppPathnames = keyof typeof pathnames;
+export type AppPathnames = keyof typeof routing.pathnames;

@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import styles from '../home.module.scss'
 import 'swiper/swiper-bundle.css';
 import SliderProjectsHome from '../../components/sliderProjectsHome/sliderProjectsHome';
@@ -18,9 +18,17 @@ import clickEffectBlack from "../../../public/lottie/clickEffectDark.json";
 import Icon from '../../components/icon';
 import {useTranslations} from 'next-intl';
 
+const INTRO_SEEN_KEY = '__homeIntroSeen'
+
+function shouldShowIntro() {
+  if (typeof window === 'undefined') return true
+  return !window[INTRO_SEEN_KEY]
+}
+
 export default function Home() {
 
-  const [isOpen, setIsOpen] = useState(true)
+  const [playIntro] = useState(shouldShowIntro)
+  const [isOpen, setIsOpen] = useState(playIntro)
   const { theme, setTheme } = useTheme();
 
   const h1Anim = useMemo(() => ({
@@ -63,6 +71,11 @@ export default function Home() {
   };
 
   const t = useTranslations('home');
+  const contentDelay = playIntro ? 1 : 0
+
+  useLayoutEffect(() => {
+    window[INTRO_SEEN_KEY] = true
+  }, [])
 
   useEffect(() => {
     if (typeof localStorage !== 'undefined') {
@@ -131,22 +144,22 @@ export default function Home() {
       </AnimatePresence>
       {!isOpen && (
       <motion.div 
-      initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{duration: .5, delay: 1}}
+      initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{duration: .5, delay: contentDelay}}
       className={`grid ${styles.homeContainer}`} 
       >
-        <Widget gridArea='me' delay={1.5} x={-40}>
+        <Widget gridArea='me' delay={playIntro ? 1.5 : 0} x={-40}>
           <MyPresentation />
         </Widget>
-        <Widget gridArea='projects' delay={1.7} y={40}>
+        <Widget gridArea='projects' delay={playIntro ? 1.7 : 0.2} y={40}>
           <SliderProjectsHome />
         </Widget>
-        <Widget gridArea='game' delay={1.9} x={40}>
+        <Widget gridArea='game' delay={playIntro ? 1.9 : 0.4} x={40}>
           <Game />
         </Widget>
-        <Widget gridArea='themeColor' delay={2.1} y={-40}>
+        <Widget gridArea='themeColor' delay={playIntro ? 2.1 : 0.6} y={-40}>
           <ThemeSelector customClass="size-20"/>
         </Widget>
-        <Widget gridArea='darkMode' delay={2.2} y={-40}>
+        <Widget gridArea='darkMode' delay={playIntro ? 2.2 : 0.7} y={-40}>
             <button className='relative size-20 rounded-full' onClick={() => handleTheme()}>
             {theme === 'light' ? (
               <Image src='https://img.icons8.com/ios-filled/100/crescent-moon.png' alt='moon' width={80} height={80} />
@@ -155,14 +168,14 @@ export default function Home() {
             )}
             </button>
         </Widget>
-        <Widget gridArea='github' delay={2.3} x={40}>
+        <Widget gridArea='github' delay={playIntro ? 2.3 : 0.8} x={40}>
           <a href='https://github.com/Evanchauffour' target='_blank' className='z-10 flex size-full items-center justify-center'>
-            <Icon src='/github.svg' width={80} height={80} />
+            <Icon src='/github.svg' width={80} height={80} alt='GitHub' />
           </a>
         </Widget>
-        <Widget gridArea='linkedin' delay={2.3} x={40}>
+        <Widget gridArea='linkedin' delay={playIntro ? 2.3 : 0.8} x={40}>
           <a href='https://www.linkedin.com/in/evan-chauffour/' target='_blank' className='z-10 flex size-full items-center justify-center'>
-            <Icon src='/linkedin.svg' width={80} height={80} />
+            <Icon src='/linkedin.svg' width={80} height={80} alt='LinkedIn' />
           </a>
         </Widget>
       </motion.div>

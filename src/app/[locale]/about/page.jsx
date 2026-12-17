@@ -1,16 +1,15 @@
 'use client'
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import { motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
 import Image from 'next/image';
-import pp from '../../../../public/pp.JPG';
+import pp from '../../../../public/pp.jpg';
 import Header from "../../../components/header/Header";
 import Footer from "../../../components/footer/Footer";
 import Title from '../../../components/title/Title';
 
 export default function About() {
-  const [titleLoaded, setTitleLoaded] = useState(false);
   const themeColor = useMemo(() => [
     {
       color: 'from-darkPrimary to-lightAccent',
@@ -40,41 +39,98 @@ export default function About() {
   }, [themeColor]);
 
   const t = useTranslations('about');
-
-  const isLoaded = () => {
-    console.log('Title is loaded');
-    setTitleLoaded(true);
-  }
+  const studies = t.raw('studies');
+  const ink = 'light:text-lightText darkTheme:text-lightBackground';
 
   return (
     <>
       <Header color='secondary'/>
         <div style={{minHeight: 'calc(100vh)'}}>
         <motion.div className='mt-12 flex w-full flex-row items-center justify-center overflow-hidden md:mt-28'>
-          <Title title={t('title')} color='secondary' isLoaded={isLoaded}/>
+          <Title title={t('title')} color='secondary'/>
         </motion.div>
-        {titleLoaded &&
-        <div className='min-[500px]: my-10 flex flex-row items-center justify-center'>
-          <div className='relative flex h-full flex-col lg:flex-row'>
-            <motion.div 
-            className='hidden h-80 w-full translate-x-0 rounded-lg lg:flex lg:size-[500px] lg:translate-x-12'
-            >
-              <Image 
-                src={pp} alt='Ma photo'
-                className='size-full object-cover'
+        <div className='mx-auto my-16 grid w-full max-w-5xl items-center gap-10 px-6 md:my-24 lg:grid-cols-[minmax(260px,380px)_1fr] lg:gap-16'>
+          <motion.div
+            className='mx-auto w-full max-w-sm lg:mx-0 lg:max-w-none'
+            initial={{ opacity: 0, y: 28 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.4 }}
+            transition={{ duration: 0.7, ease: 'easeOut' }}
+          >
+            <div className='relative aspect-[4/5] w-full overflow-hidden'>
+              <Image
+                src={pp}
+                alt='Ma photo'
+                fill
+                className='object-cover'
+                sizes='(min-width: 1024px) 380px, 80vw'
               />
-            </motion.div>
-            <motion.div
-            className='block w-full translate-x-0 self-center bg-gradient-to-r p-1 theme1:from-darkSecondary theme1:to-darkPrimary theme2:from-theme2-primary theme2:to-theme2-accent theme3:from-theme3-primary theme3:to-theme3-accent sm:w-[500px] lg:-translate-x-12'
-            >
-              <div className="p-7 light:bg-lightBackground darkTheme:bg-darkBackground">
-                <h2 className='mb-5 text-2xl light:text-lightText darkTheme:text-lightBackground'>Hey ! <br/>{t('me')}<br/>{t('jobAndAge')}</h2>
-                <p className='font-sora font-thin leading-5 light:text-lightText darkTheme:text-lightBackground'>{t('content')} <a href='https://opstaffai.com/en' rel='noopener noreferrer' target='_blank' className='underline'>OpStaff AI</a></p>
-              </div>
-            </motion.div>
-          </div>
+            </div>
+          </motion.div>
+          <motion.div
+            initial={{ opacity: 0, y: 28 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.4 }}
+            transition={{ duration: 0.7, ease: 'easeOut', delay: 0.15 }}
+          >
+            <h2 className={`mb-5 text-2xl font-semibold ${ink}`}>Hey ! <br/>{t('me')}<br/>{t('jobAndAge')}</h2>
+            <p className={`font-sora font-normal leading-7 ${ink}`}>{t('content')}</p>
+            <p className={`mt-4 font-sora font-normal leading-7 ${ink}`}>{t('freelance')}</p>
+          </motion.div>
         </div>
-        }
+        <section className='mx-auto mb-28 w-full max-w-5xl px-6'>
+          <ol className='relative'>
+            <div
+              aria-hidden='true'
+              className='absolute bottom-8 left-[5px] top-4 w-px bg-lightText opacity-25 darkTheme:bg-lightBackground md:left-1/2 md:-translate-x-1/2'
+            />
+            {studies.map((study, index) => {
+              const onLeft = index % 2 === 0
+
+              return (
+                <motion.li
+                  key={study.years}
+                  className={`relative pb-16 pl-12 last:pb-4 md:w-1/2 md:pb-24 md:pl-0 ${
+                    onLeft ? 'md:pr-16 md:text-right' : 'md:ml-auto md:pl-16'
+                  }`}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.35 }}
+                  transition={{ duration: 0.5, delay: index * 0.06 }}
+                >
+                  <span
+                    aria-hidden='true'
+                    className={`absolute top-3 size-3 rounded-full bg-lightText ring-4 ring-lightBackground left-0 darkTheme:bg-lightBackground darkTheme:ring-darkBackground ${
+                      onLeft ? 'md:left-auto md:right-0 md:translate-x-1/2' : 'md:-translate-x-1/2'
+                    }`}
+                  />
+                  <p className={`text-4xl font-bold leading-none md:text-5xl ${ink}`}>
+                    {study.years}
+                  </p>
+                  <h3 className='mt-4 text-2xl font-semibold light:text-lightText darkTheme:text-lightBackground'>
+                    {study.title}
+                  </h3>
+                  {study.detail && (
+                    <p className='mt-1 font-medium light:text-lightText darkTheme:text-lightBackground'>
+                      {study.detail}
+                    </p>
+                  )}
+                  <p className='mt-1 font-normal leading-6 light:text-lightText darkTheme:text-lightBackground'>
+                    {study.school}
+                  </p>
+                  {study.milestone && (
+                    <div className='mt-5'>
+                      <p className={`text-lg font-semibold ${ink}`}>{t('freelanceLabel')}</p>
+                      <p className='mt-1 font-medium light:text-lightText darkTheme:text-lightBackground'>
+                        {t('freelanceNote')}
+                      </p>
+                    </div>
+                  )}
+                </motion.li>
+              )
+            })}
+          </ol>
+        </section>
         </div>
       <Footer />
     </>

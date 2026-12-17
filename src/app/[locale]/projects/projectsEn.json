@@ -2,174 +2,106 @@
   "portfolio": [
     {
       "id": "1",
-      "name": "Product Page",
-      "description": "This website is a product page concept I created as part of a contest organized by a YouTuber. I created this page inspired by an existing design to which I added a burger menu and a dark mode. This page is made with HTML, CSS, and Vanilla JS.",
-      "website_link": "https://evanchauffour.github.io/Concours-Product-page/",
-      "github_link": "https://github.com/Evanchauffour/Concours-Product-page",
-      "images": {
-        "desktop": [
-          "/pageProduct.webm"
-        ]
-      },
+      "name": "Internal training platform",
+      "year": "2025",
+      "kind": "Freelance",
+      "summary": "A business app that lets a company upload content, including videos, so employees can train and answer quizzes.",
+      "detail": "A freelance mission I carried alone, from November 2024 to March 2025. The company needed a place to host its training and a way to check that employees had actually gone through it. I took the project from mockups through to production.",
+      "work": [
+        "Scoped the need and designed the mockups",
+        "Built the platform end to end",
+        "Video upload and training-content management",
+        "A path through the content, then quizzes to check what people had learned",
+        "Production deployment and infrastructure with Coolify"
+      ],
       "technologies": [
-        {
-          "img": "https://img.icons8.com/color/48/html-5--v1.png",
-          "label": "HTML"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
+        "Next.js",
+        "Prisma",
+        "PostgreSQL",
+        "Supabase",
+        "Coolify"
       ]
     },
     {
       "id": "2",
-      "name": "Patricia Revollat",
-      "description": "I had the opportunity to design a personal website for a kinesiologist and magnetizer. This project was created using WordPress to build an attractive and informative online showcase. The site includes essential informative sections, including a detailed presentation of the kinesiologist and magnetizer, her approach, methods, and services offered. To enhance the user experience, I integrated subtle animations using JavaScript. These animations add a touch of interactivity to the site while maintaining a professional atmosphere. Finally, a custom contact form was included to facilitate communication between the kinesiologist and visitors, allowing potential clients to ask questions, request additional information, or schedule appointments directly.",
-      "website_link": "https://patriciarevollat.fr/",
-      "images": {
-        "desktop": [
-          "/patricia.webm"
-        ],
-        "mobile": [
-          "/patriciaMobile.webm"
-        ]
-      },
+      "name": "Vivre & Vaincre Charcot",
+      "year": "2026",
+      "kind": "Freelance",
+      "summary": "Showcase site for the association, to support people with Charcot's disease and present its work.",
+      "detail": "The site introduces the association, explains the disease, publishes testimonies, shares research news, and lists events. The content is edited in Sanity.",
+      "work": [
+        "Designed and built the site with Next.js",
+        "Pages for the association, testimonies, articles, and events",
+        "Content integration in Sanity, so the association can update it",
+        "Put the site online"
+      ],
+      "images": [
+        "/projectsImg/vivre-charcot.jpg"
+      ],
       "technologies": [
-        {
-          "label": "WordPress",
-          "img": "/wordpress.svg"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
-      ]
+        "Next.js",
+        "Sanity"
+      ],
+      "website_link": "https://www.vivre-et-vaincre-charcot.fr/"
     },
     {
       "id": "3",
-      "name": "Lucile Marjollet",
-      "description": "I created a showcase website using WordPress for a relational psychopractitioner, a personal project aimed at presenting her activity in a professional and attractive manner. The site is based on WordPress for its ease of use and content management, allowing the psychopractitioner to update the content herself. I integrated JavaScript animations to bring the site to life, enhancing its visual appeal while maintaining a calm and professional environment. This project allowed for the creation of an engaging and professional online presence for the psychopractitioner, highlighting her expertise while captivating visitors' attention with subtle animations.",
-      "website_link": "https://lucilemarjollet.com/",
-      "images": {
-        "desktop": [
-          "/lucile.webm"
-        ],
-        "mobile": [
-          "/lucileMobile.webm"
-        ]
-      },
+      "name": "Document connector",
+      "year": "2026",
+      "kind": "Freelance",
+      "summary": "A Python connector between a document management platform and a third-party system.",
+      "detail": "A mission from November to December 2026. The two systems did not share their information, and the connector links them. I built it in Python, end to end, from Python foundations, full stack experience, and AI tools.",
+      "work": [
+        "Analysed the need between the document platform and the third-party system",
+        "Designed the integration",
+        "Built a working solution in Python",
+        "Delivered a usable version"
+      ],
       "technologies": [
-        {
-          "label": "WordPress",
-          "img": "/wordpress.svg"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
+        "Python"
       ]
     },
     {
       "id": "4",
-      "name": "ShareSpend",
-      "description": "ShareSpend is a mobile application I am currently developing using React Native in my spare time. It simplifies the tracking and management of shared expenses among friends, family, or colleagues. With a user-friendly interface, ShareSpend makes financial management easy and efficient. Once completed, it may be available on download platforms, realizing my project from A to Z.",
-      "images": {
-        "mobile": [
-          "/sharespendCompressed.webm"
-        ]
-      },
-      "github_link": "https://github.com/Evanchauffour/ShareSpend-Backend",
+      "name": "BeBudg",
+      "year": "2026",
+      "kind": "Personal project",
+      "summary": "A budget app with AI and open banking.",
+      "detail": "I built it for myself, as a real product rather than a client brief. The app connects accounts through open banking and uses AI in the budget.",
+      "work": [
+        "Shaped the product and how it is used",
+        "Mobile app in React Native",
+        "API in NestJS",
+        "Open banking and AI integration"
+      ],
+      "images": [
+        "/projectsImg/bebudg.jpg"
+      ],
       "technologies": [
-        {
-          "label": "React Native",
-          "img": "/reactNative.svg"
-        },
-        {
-          "label": "Tailwind",
-          "img": "/tailwind.svg"
-        },
-        {
-          "label": "NodeJs",
-          "img": "/nodejs.svg"
-        },
-        {
-          "label": "Express",
-          "img": "/express.svg"
-        },
-        {
-          "label": "MongoDb",
-          "img": "/mongodb.svg"
-        }
+        "React Native",
+        "NestJS"
       ]
     },
     {
       "id": "5",
-      "name": "Greenhouse",
-      "description": "The connected greenhouse is a project carried out as part of my studies. The goal was to design a greenhouse connected via Arduino that can be controlled remotely. In this project, I developed the control application for the greenhouse. To retrieve the greenhouse data, I used a Node.js server in which I integrated the Socket.io library to send real-time data to the application's frontend using WebSockets. For the interface, I used Next.js along with the Socket.io library to retrieve the greenhouse data.",
-      "images": {
-        "desktop": [
-          "/serre.webm"
-        ]
-      },
-      "github_link": "https://github.com/Evanchauffour/Serre",
+      "name": "LifeCanvas",
+      "year": "2026",
+      "kind": "Personal project",
+      "summary": "A SaaS that generates endless drawings from users' photos.",
+      "detail": "The idea is to start from a real photo and produce a series of drawings, rather than a single image. It is a product I built for myself.",
+      "work": [
+        "Designed the product and the flow: a photo in, drawings out",
+        "Interface in Next.js",
+        "API in NestJS",
+        "Drawing generation through AI APIs, including OpenAI"
+      ],
+      "images": [
+        "/projectsImg/life-canvas.jpg"
+      ],
       "technologies": [
-        {
-          "label": "NextJs",
-          "img": "/nextjs.svg"
-        },
-        {
-          "label": "Tailwind",
-          "img": "/tailwind.svg"
-        },
-        {
-          "label": "NodeJs",
-          "img": "/nodejs.svg"
-        },
-        {
-          "label": "Socket.io",
-          "img": "/socketio.svg"
-        }
-      ]
-    },
-    {
-      "id": "6",
-      "name": "Le Clos Montagny",
-      "description": "I had the opportunity to work on a school project titled 'Le Clos Montagny', carried out over two weeks: one week of design and one week of development, which I handled. Our client wanted a website that reflected her personality to present her three lodgings. We used WordPress for this project to allow our client to modify her content as she wishes and to evolve the site. The site includes a detailed presentation of the three lodgings, highlighting their unique features and services offered. We also integrated attractive images and detailed descriptions for each lodging to provide visitors with all the necessary information to make an informed choice. To enhance the user experience, we included subtle animations using JavaScript, adding a touch of interactivity while maintaining a friendly and professional atmosphere. Finally, a custom contact form was added to facilitate communication between our client and site visitors, allowing potential clients to ask questions, request additional information, or book a stay directly.",
-      "images": {
-        "desktop": [
-          "/clos.webm"
-        ],
-        "mobile": [
-          "/closMobile.webm"
-        ]
-      },
-      "github_link": "https://github.com/Evanchauffour/leclosmontagny",
-      "technologies": [
-        {
-          "label": "WordPress",
-          "img": "/wordpress.svg"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/css3.png",
-          "label": "CSS"
-        },
-        {
-          "img": "https://img.icons8.com/color/48/javascript--v1.png",
-          "label": "JavaScript"
-        }
+        "Next.js",
+        "NestJS",
+        "OpenAI"
       ]
     }
   ]

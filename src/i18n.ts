@@ -1,14 +1,16 @@
-import {notFound} from 'next/navigation';
+import {hasLocale} from 'next-intl';
 import {getRequestConfig} from 'next-intl/server';
- 
-// Can be imported from a shared config
-const locales = ['en', 'fr'];
- 
+import {locale as getLocaleParam} from 'next/root-params';
+import {routing} from './config';
+
 export default getRequestConfig(async ({locale}) => {
-  // Validate that the incoming `locale` parameter is valid
-  if (!locales.includes(locale as any)) notFound();
- 
+  const requested = locale ?? await getLocaleParam();
+  const resolved = hasLocale(routing.locales, requested)
+    ? requested
+    : routing.defaultLocale;
+
   return {
-    messages: (await import(`../messages/${locale}.json`)).default
+    locale: resolved,
+    messages: (await import(`../messages/${resolved}.json`)).default
   };
 });
